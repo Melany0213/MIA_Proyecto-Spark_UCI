@@ -1,0 +1,13 @@
+# Carpetas de compilación
+target/
+bin/
+
+# Configuraciones locales de VS Code
+.vscode/
+.settings/
+.classpath
+.project
+
+# Datos pesados (No subir los CSV)
+datos_retail/
+*.csv
